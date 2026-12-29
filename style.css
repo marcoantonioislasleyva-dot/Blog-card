@@ -1,0 +1,127 @@
+
+:root{
+    --color-primary : hsl(47, 88%, 63%);
+    --color-secundary : hsl(0, 0%, 100%);
+    --color-tertiary : hsl(0, 0%, 42%);
+    --color-quaternary : hsl(0, 0%, 7%);
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/static/Figtree-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("./assets/fonts/static/Figtree-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-primary);
+    align-items: center;
+    justify-content: center;
+    font-family: "Figtree", sans-serif;
+
+}
+
+main {
+  flex: 1; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.card-blog{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-secundary);
+    min-height: 50vh;
+    min-width: 20vw ;
+    max-width: 90vw;
+    border-radius: 24px;
+    border: black solid 1px;
+    padding: 24px;
+    /* desplazamiento-x | desplazamiento-y | desenfoque | color */
+    box-shadow: 10px 10px  black ;
+}
+
+.card-blog__image{
+    height: 190px;
+    max-height: 170px;
+    max-width: 500px;
+    /* arriba | izquierda y derecha | abajo */
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.card-blog__content{
+    margin-top: 24px;
+    max-width: 290px;
+    font-family: Figtree;
+}
+
+.card-blog__tag{
+    background-color: var(--color-primary);
+    padding: 6px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.card-blog__date{
+    display: block; 
+    margin-top: 20px;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+.card-blog__title{
+    font-size: 20px;
+}
+.card-blog__title:hover{
+    color: var(--color-primary);
+    cursor: pointer;
+}
+
+.card-blog__description{
+    font-size: 15px;
+    margin-top: 20px;
+    color: var(--color-tertiary);
+    line-height: 1.4;
+}
+.card-blog__author{
+    margin-top: 24px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.card-blog__image-avatar{
+    height: 50px;
+}
+.card-blog__author-name{
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+.attribution {
+    font-size: 0.6875rem; 
+    text-align: center; 
+    margin-top: auto;
+}
+    
+.attribution a { color: hsl(228, 45%, 44%); }
+
